@@ -16,7 +16,7 @@ import edu.university.recommendation.metrics.PerformanceMetrics;
  */
 public class Application {
     
-    private static final String SYSTEM_NAME = "Sistema de Recomendação Universitária";
+    private static final String SYSTEM_NAME = "Sistema Inteligente de Recomendações Acadêmicas";
     private static final String VERSION = "2.0.0";
     private static final String AUTHOR = "Projeto TG - Universidade";
     

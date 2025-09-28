@@ -1,4 +1,4 @@
-# Sistema de Recomendação Universitária
+# Sistema Inteligente de Recomendações Acadêmicas
 
 ## Instalação e Execução
 

@@ -1,8 +1,8 @@
-# Sistema de Recomendação de Oportunidades Universitárias - Projeto Completo
+# Sistema Inteligente de Recomendações Acadêmicas - Projeto Completo
 
 ## Informações Autorais
 
-**Projeto:** Sistema de Recomendação Universitária  
+**Projeto:** Sistema Inteligente de Recomendações Acadêmicas  
 **Versão:** 2.0.0  
 **Autor:** Projeto TG - Universidade  
 **Data:** 2025  
